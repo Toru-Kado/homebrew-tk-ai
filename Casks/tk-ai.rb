@@ -3,12 +3,12 @@ cask "tk-ai" do
 
   on_intel do
     url "https://github.com/Toru-Kado/hybrid-ai-platform/releases/download/v#{version}/TK-AI-#{version}.dmg"
-    sha256 "729f05ffa8e0ec7996e89ed8b89d4d888cbc0f23793f2a3b29fc5523f4191043"
+    sha256 "e53ad0bbeac87c4a8af9581b90a23c995693aa2f29b16b0c89835a8fa2557916"
   end
 
   on_arm do
     url "https://github.com/Toru-Kado/hybrid-ai-platform/releases/download/v#{version}/TK-AI-#{version}-arm64.dmg"
-    sha256 "0a851a147be347aa94c9b300bfe06f459ea461bf655c5d4c5c9f684330303cfe"
+    sha256 "05db6d1a00875ccc6983c6a9446cf6f48f30921855db59597982a1b4135f2127"
   end
 
   name "TK-AI"
